@@ -22,6 +22,11 @@ function main() {
         console.log("No notes yet. Add one with: notes add <text>");
         return;
       }
+      // Function to get a random quote
+function getRandomQuote() {
+  const randomIndex = Math.floor(Math.random() * quotes.length);
+  return quotes[randomIndex];
+}
       for (const note of notes) {
         console.log(`#${note.id}  ${note.text}`);
       }
